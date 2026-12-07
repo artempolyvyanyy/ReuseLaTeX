@@ -137,3 +137,30 @@ Version history for the LLNCS LaTeX2e class
           samplepaper.tex         new sample paper
 
           llncsdoc.pdf            new LaTeX class documentation
+
+12.01.22  llncs.cls        2.21   fixed German and French \maketitle, bug reported by
+                                  Alexander Malkis, Technical University of Munich;
+                                  use detokenized argument in the definition of \doi
+                                  to allow underscores in DOIs
+
+05.09.22  llncs.cls        2.22   robust redefinition of \vec (bold italics), bug
+                                  reported by Alexander Malkis, TUM
+
+02.11.23  llncs.cls        2.23   \ackname changed from "Acknowledgements" (BE) to
+                                  "Acknowledgments" (AE).
+                                  \discintname introduced for the new, mandatory
+                                  section "Disclosure of Interests".
+                                  New "credits" environment introduced to provide
+                                  small run-in headings for "Acknowledgments" and
+                                  the "Disclosure of Interests".
+
+29.01.24  llncs.cls        2.24   bugfixes for options envcountsame and envcountsect
+
+03.09.26  llncs.cls        2.25   new command \description to insert alternative texts
+
+          samplepaper.tex         added command \description example in figure environment
+                                  added Package "\usepackage{newtxtext}" and "\usepackage[varvw]{newtxmath}" to select Times Roman as basic font
+
+          llncsdoc.pdf            added Best Practices sections, Accessibility section, Submission checklist section and Conclusion and Contact sections.
+                                  removed Obsolete class Options section
+        
