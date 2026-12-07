@@ -24,14 +24,16 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+% Configure track changes
 %\newcommand{\change}[2]{#2}                                            % \change{from}{to} % SHOW CHANGED TEXT ONLY IN STANDARD STYLE
 %\newcommand{\change}[2]{\textcolor{blue}{#2}}                          % \change{from}{to} % SHOW CHANGED TEXT ONLY IN BLUE
 \newcommand{\change}[2]{\textcolor{red}{\sout{#1}}\textcolor{blue}{#2}} % \change{from}{to} % SHOW ORIGNIAL AND CHANGED TEXT
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\NewDocumentCommand{\blind}{o m}{\IfValueTF{#1}{#2}{BLIND FOR REVIEW}}	% use this command for double-blind review
-%\NewDocumentCommand{\blind}{o m}{\IfValueTF{#1}{#1}{#2}}	              % use this command for the final submission to "unblind" the manuscript
+% Configure blinding
+%\NewDocumentCommand{\blind}{o m}{\IfValueTF{#1}{#2}{BLIND FOR REVIEW}}	% use this command for double-blind review
+\NewDocumentCommand{\blind}{o m}{\IfValueTF{#1}{#1}{#2}}	              % use this command for the final submission to "unblind" the manuscript
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 

@@ -50,3 +50,7 @@ tpl/tkde/bare_jrnl_compsoc.bbl
 tpl/tkde/bare_jrnl_compsoc.log
 tpl/tkde/bare_jrnl_compsoc.pdf
 tpl/tkde/bare_jrnl_compsoc.synctex.gz
+main.reuse.fls
+data/processmining.xlsx
+data/discovery.csv
+main.reuse.fdb_latexmk

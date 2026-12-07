@@ -5,7 +5,7 @@
 % First created on: Nov 9, 2019
 % Last updated on:  Feb 4, 2025
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\def\mode{lncs}
+\def\mode{article}
 \input{core.style}
 \input{core.constants}
 \input{core.config}
@@ -32,9 +32,11 @@
 \chat{Author}{Thanks, I will do that!}
 \done{Author}{Briefly discuss the research area of process mining.}
 
+% Example of track changes
 Use the {$\backslash$change\{old text\}\{new text\}} command to track changes in the manuscript like this: \change{old text}{new text}; where ``old text'' is the old text and ``new text'' is the new text.
 Use one of the three versions of the command in \texttt{core.config.tex} to suit your purpose.
 
+% Example of preparing for double-blind review
 Use the {$\backslash$blind\{Artem Polyvyanyy\}} command to remove information that would identify the authors of this manuscript when preparing it for a double-blind review like this: \blind{Artem Polyvyanyy}.
 Use {$\backslash$blind[Unblinded text]\{Blinded text\}} to seamlessly switch between unblinded and blinded text like this:
 \blind[In our previous work~\cite{PolyvyanyyPQM2022}, we showed that \ldots]{Previously, \citet{PolyvyanyyPQM2022} showed that \ldots}.
