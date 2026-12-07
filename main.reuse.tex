@@ -5,9 +5,10 @@
 % STEP 1: Select documentclass (layout style) to use.
 % NB. Only one \def\mode command must be uncommented below.
 
-%\def\mode{article}     % Layout your manuscript in the article style (default)
-\def\mode{lncs}        % Layout your manuscript in the LNCS style (BPM, CAiSE)
+\def\mode{article}     % Layout your manuscript in the article style (default)
+%\def\mode{lncs}        % Layout your manuscript in the LNCS style (BPM, CAiSE)
 %\def\mode{ieeeconf}    % Layout your manuscript in the IEEE conference style
+%\def\mode{acmmanu}     % Layout your manuscript in the ACM manuscript style (ICPM)
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \input{core.style}
 \input{core.constants}
@@ -19,7 +20,7 @@
 
 % Import extra packages
 \usepackage{subfig}
-\usepackage{txfonts} % times
+\ifthenelse{\equal{\mode}{acmmanu}}{}{\usepackage{txfonts}} % times
 \usepackage{lipsum}
 \usepackage{adjustbox}
 

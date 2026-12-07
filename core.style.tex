@@ -45,6 +45,34 @@
             pdfborder={0.25 0.25 0.25}]{hyperref}
 \hypersetup{bookmarksdepth}
 }
+\makeatletter
+\def\acmmanu{% ACM manuscript
+% Prefer the uploaded ACM class while retaining the standard class name.
+\def\input@path{{./tpl/acmmanu/acmart-primary/}}
+\IfFileExists{./tpl/acmmanu/acmart-primary/acmart.cls}{%
+  \@ifundefined{declare@file@substitution}{}{%
+    \declare@file@substitution{acmart.cls}{./tpl/acmmanu/acmart-primary/acmart.cls}}}{}
+% acmart loads these packages itself; pass the shared project options first.
+\PassOptionsToPackage{square,sort&compress,comma,numbers}{natbib}
+\PassOptionsToPackage{dvipsnames}{xcolor}
+\documentclass[manuscript]{acmart}
+\bibliographystyle{./tpl/acmmanu/acmart-primary/ACM-Reference-Format}
+\usepackage[firstpage]{draftwatermark}
+\SetWatermarkAngle{0}
+\SetWatermarkFontSize{10pt}
+\SetWatermarkHorCenter{160mm}
+\SetWatermarkVerCenter{245mm}
+\SetWatermarkLightness{0.6}
+\SetWatermarkText{Draft{,} {\DTMenglishmonthname{\month} \the\year}}
+\hypersetup{pdfsubject={},
+            pdftitle={},
+            pdfauthor={},
+            pdfkeywords={},
+            colorlinks=true,
+            pdfborder={0.5 0.5 0.5},
+            bookmarksdepth}
+}
+\makeatother
 \def\article{%
 \documentclass{article}	 % article
 \setlength{\paperheight} {232.8mm}

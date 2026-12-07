@@ -36,10 +36,17 @@
 %-------------------------------------------------------------------------------
 
 % Use natbib package
-\usepackage[square,sort&compress,comma,numbers]{natbib}
-\renewcommand{\bibfont}{\small}
-\renewcommand{\bibsep}{0pt}
-\renewcommand{\bibsection}{\section*{References}\vspace{-2mm}}
+% acmart loads and configures natbib itself and owns bibliography formatting.
+\makeatletter
+\@ifclassloaded{acmart}{%
+  \setcitestyle{numbers,sort&compress}%
+}{%
+  \usepackage[square,sort&compress,comma,numbers]{natbib}%
+  \renewcommand{\bibfont}{\small}%
+  \renewcommand{\bibsep}{0pt}%
+  \renewcommand{\bibsection}{\section*{References}\vspace{-2mm}}%
+}
+\makeatother
 
 %-------------------------------------------------------------------------------
 %\usepackage{amsthm}
@@ -72,7 +79,10 @@
 \usepackage{ifthen}
 %-------------------------------------------------------------------------------
 % https://en.wikibooks.org/wiki/LaTeX/Colors
-\usepackage[usenames,dvipsnames]{xcolor}
+% acmart already loaded xcolor with dvipsnames passed by core.style.tex.
+\makeatletter
+\@ifclassloaded{acmart}{}{\usepackage[usenames,dvipsnames]{xcolor}}
+\makeatother
 %-------------------------------------------------------------------------------
 %https://ctan.org/pkg/algorithm2e?lang=en
 \usepackage[algoruled,vlined,linesnumbered]{algorithm2e}
@@ -109,6 +119,15 @@
 \usepackage[textsize=scriptsize,colorinlistoftodos]{todonotes}
 \else
 \usepackage[textsize=scriptsize,colorinlistoftodos,disable]{todonotes} % disable all todo notes
+\fi
+% acmart's \@starttoc takes the list title as a second argument.
+\ifshowtodos
+\makeatletter
+\@ifclassloaded{acmart}{%
+  \renewcommand{\listoftodos}[1][\@todonotes@todolistname]{%
+    \@starttoc{tdo}{#1}}%
+}{}
+\makeatother
 \fi
 % useful commands
 % \missingfigure{My comment} - specify a missing figure

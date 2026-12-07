@@ -6,7 +6,6 @@
 % Default commands
 \newcommand{\paragraphstart}[2]{{#1}{#2}}
 
-
 \ifthenelse{\equal{\mode}{article}}{
 % ARTICLE
 \date{\today}
@@ -20,8 +19,22 @@
 \noindent
 \textbf{Keywords:} \articlekeyword
 \end{abstract}
-}%
-{%
+}{%
+% ACM manuscript
+\ifthenelse{\equal{\mode}{acmmanu}}{%
+\title[\articletitlerunning]{\articletitle}
+\articleacmauthors
+\renewcommand{\shortauthors}{\articleauthorrunning}
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+% Define \articleacmccs in core.config.tex using ACM's generated \ccsdesc
+% commands. It is intentionally empty until the paper's CCS terms are known.
+\providecommand{\articleacmccs}{}
+\articleacmccs
+\keywords{\articlekeyword}
+\maketitle
+}{%
 % LNCS, LNBIP
 \ifthenelse{\equal{\mode}{lncs}}{%
 \date{\today}
@@ -56,6 +69,6 @@
 }%
 {
 % add new front matter
-}}}
+}}}}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
