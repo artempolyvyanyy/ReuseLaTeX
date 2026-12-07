@@ -54,3 +54,6 @@ main.reuse.fls
 data/processmining.xlsx
 data/discovery.csv
 main.reuse.fdb_latexmk
+core.style.aux
+core.style.fdb_latexmk
+core.style.fls

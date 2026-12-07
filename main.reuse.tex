@@ -1,17 +1,20 @@
 % !TEX root = ./main.reuse.tex
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% An empty LaTeX project with useful packages and commands
-%
-% First created on: Nov 9, 2019
-% Last updated on:  Feb 4, 2025
+% A LaTeX project with useful packages and commands
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\def\mode{article}
+% STEP 1: Select documentclass (layout style) to use.
+% NB. Only one \def\mode command must be uncommented below.
+
+\def\mode{article}     % Layout your manuscript in the article style (default)
+%\def\mode{lncs}        % Layout your manuscript in the LNCS style (BPM, CAiSE)
+%\def\mode{ieeeconf}    % Layout your manuscript in the IEEE conference style
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \input{core.style}
 \input{core.constants}
 \input{core.config}
 \input{core.include}
 \input{core.thm.env}
-
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % TODO: CONFIGURE core.config.tex USING CONSTANTS IN core.constants.tex
 
 % Import extra packages
