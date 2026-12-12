@@ -38,3 +38,37 @@ Review and update the scaffold's example content and author information:
 
 A private repository is visible to people and services you grant access to.
 Review the files you add, including drafts and data, before pushing them.
+
+## Contribute improvements back to ReuseLaTeX
+
+To contribute a general improvement or fix, prepare a commit that the
+ReuseLaTeX maintainer can cherry-pick:
+
+1. Keep the contribution separate from your paper-specific work. Make one
+   self-contained commit containing only the changes intended for ReuseLaTeX.
+2. Push the commit to a branch in your paper repository.
+3. If the repository is private, give the ReuseLaTeX maintainer read access so
+   that the commit can be fetched.
+4. Record the repository URL, branch name, and full commit SHA. To print the
+   SHA, run:
+
+   ```sh
+   git rev-parse HEAD
+   ```
+
+5. [Open an issue in ReuseLaTeX](https://github.com/artempolyvyanyy/ReuseLaTeX/issues/new)
+   and complete the fields as follows:
+
+   - **Title:** `Contribution: SHORT_DESCRIPTION`
+   - **Description:**
+
+     ```text
+     Summary: SHORT_DESCRIPTION
+     Repository: REPOSITORY_URL
+     Branch: BRANCH_NAME
+     Commit: COMMIT_SHA
+     ```
+
+   Replace each placeholder with the contribution details. The maintainer can
+   then fetch the commit and apply it to ReuseLaTeX with
+   `git cherry-pick COMMIT_SHA`.
