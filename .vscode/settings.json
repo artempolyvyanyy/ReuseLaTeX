@@ -1,0 +1,8 @@
+{
+  "latex-workshop.latex.build.enableMagicComments": true,
+  "latex-workshop.latex.rootFile.indicator": "\\begin{document}",
+  "latex-workshop.latex.search.rootFiles.include": [
+    "main.reuse.tex"
+  ],
+  "latex-workshop.latex.build.rootfileInStatus": true
+}
